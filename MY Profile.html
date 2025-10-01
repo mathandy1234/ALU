@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="about">
+        <h1>Welcome To My Portfolio</h1>
+        <p>Hi, I'm Thandiwe Mable Luthuli, a web developer with a passion for creating responsive and accessible websites.</p>
+        <div class="center">
+        <img src="image 1.JPEG" alt="ALU" Width="250" height="300">
+         <form class="form-box">
+        <div class="input-group">
+             <label for="email" class="floating-lavel">Email address</label>
+            <input type="email" id="email" class="input-feild" placeholder="" required>
+        </div>
+        <div class="input-group">
+            <label for="password" class="floating-lavel">Password</label>
+            <input type="password" id="password" class="input-feild" placeholder="" required>
+            <div class="eye-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye-icon lucide-eye"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+        </div>
+        <div class="input-group checkbox-group">
+            <div class="form-col remeber-me">
+              <input type="checkbox" id="remeber-me-checkbox" class="checkbox-feild">
+               <label for="remeber-me-checkbox" >Password</label>  
+            </div>
+            <div class="form-col">
+                <a href="#" class="form-link">Forgot password?</a>
+            </div>
+        </div>
+        <button type="Submit" class="form-btn form-btn--submit">Sign In</button>
+    </form>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>PROJECTS</h2>
+        <div class="project-grid">
+            <div class="project"> 
+                <h3>PROJECT 1</h3>
+                <img src="coffee.jpeg" alt="ALU" >
+                <p>I have design a coffee resturent menu</p>
+            </div>
+            <div class="project">
+                <h3>PROJECT 2</h3>
+                <img src="game.jpeg" alt="ALU">
+                <p>I have design a game</p>
+            </div>
+            <!-- Add more projects as needed -->
+        </div>
+    </section>
+    <section id="skills">
+        <h2>SKILLS</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+            <li>Accessibility</li>
+            <!-- Add more skills as needed -->
+        </ul>
+    </section>
+    <section id="contact">
+        <h2>CONTACT ME</h2>
+        <p>Email: <a href="mailto:your-email@example.com">thandiweluthuli93@gmail.com</a></p>
+        <p>whatapp: <a href="https://www.linkedin.com/in/your-profile" target="_blank">0628258139</a></p>
+    </section>
+    <script src="script.js"></script><script>
+</body>
+</html>
